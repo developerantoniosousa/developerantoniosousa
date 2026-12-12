@@ -1,8 +1,8 @@
 # Hi there, I'm Antonio Sousa 👋
 
-### Senior Mobile Developer, React Native
+### Senior Mobile Engineer, React Native
 
-I’m a Senior Mobile Developer specialized in React Native, with 7+ years of experience (since 2018) building scalable, user-centric cross-platform apps.
+I’m a Senior Mobile Engineer specialized in React Native, with 7+ years of experience building scalable, user-centric cross-platform apps.
 
 ---
 
@@ -30,7 +30,7 @@ A complete management system for gyms, including a mobile app for students and a
 
 ### 📫 How to reach me
 
-- **LinkedIn:** [linkedin.com/in/developerantoniosousa](https://www.linkedin.com/in/developerantoniosousa/)
+- **LinkedIn:** [linkedin.com/in/developerantoniosousa](https://www.linkedin.com/in/engineer-antonio-sousa/)
 - **Email:** devantoniosousa@gmail.com
 - **Location:** Brazil (UTC-3, Overlap availability with US Eastern and Central)
 
